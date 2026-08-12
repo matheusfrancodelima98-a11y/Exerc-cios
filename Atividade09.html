@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Alunos</title>
+    <script src="atividade05.js" hefer></script>
+</head>
+<body>
+    <div class="container">
+    <h1>Gestão de notas dos alunos</h1>
+
+    <form id="form">
+        <input id="nome" type="text" placeholder="Nome" required ></input>
+        <input id="nota1" type="number" step="0.1" min="0" max="10" required></input>
+        <input id="nota2" type="number" step="0.1" min="0" max="10" required></input>
+        <button type="submit">Adicionar</button>
+    </form>
+</div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Media</th>
+                <th>Situação do Aluno</th>
+            </tr>
+        </thead>
+
+        <tbody id="listaAlunos"></tbody>
+    </table>
+</body>
+</html>
