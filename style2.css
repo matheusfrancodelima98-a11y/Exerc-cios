@@ -1,0 +1,631 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(251, 251, 251);
+    font-family: "poppins";
+}
+
+header{
+    display: flex;
+    width: 100%;
+    padding: 2%;
+    margin: 1;
+    justify-content: space-between;
+    background-color:rgb(0, 55, 255);
+    font-weight: 600;
+    ul{
+        display: flex;
+        gap:24px;
+        list-style: none;
+        background-color: rgb(255, 236, 129);
+        padding: 16px 20px;
+        color:rgb(14, 24, 129);
+        border-radius: 12px;        
+
+    }
+}
+
+a{
+    font-family: "poppins";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    padding: 6px 6px 6px 6px;
+    background-color: rgba(255, 255, 255, 0.86);
+    opacity: .5;
+    transition: all .3s;
+    box-shadow: -1px 6px 6px;
+    color: rgb(11, 14, 114);
+    text-decoration: none;
+
+}
+a:hover{
+    opacity: 1;
+}
+
+.Brasil{
+    height:200px;
+    width: 200px;
+    border-radius: 20px;
+    opacity: .8;
+    transition: all .3s;
+    box-shadow: -1px 6px 6px;
+    color: rgb(0, 2, 144);
+
+}
+.Brasil:hover{
+    opacity: 1;
+}
+.introdução{
+    padding: 2%;
+    margin-top: 20px;
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(243, 245, 134);
+    border-radius: 2px;
+    color: rgb(107, 219, 82);
+    font-family: "poppins";
+
+}
+
+.CamisadoBrasil{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px;
+    height: 450px;
+    border-radius: 20px;
+    background-color: rgb(243, 245, 134);
+    border-width: 2px;
+    
+}
+.resumobásico{
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(243, 245, 134);
+    border-radius: 20px;
+    color: rgb(30, 98, 245);
+    font-family: "poppins";
+    padding: 1px;
+    margin: 2px;
+
+
+}
+
+.resumo{
+     margin: 2px;
+    font-size: 15px;
+    padding: 10px;
+    font-family: "poppins";
+    
+}
+
+.Copade58{
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgba(18, 136, 246, 0.908);
+    border-radius: 20px;
+    color: rgb(243, 245, 134);
+     box-shadow: -1px 6px 6px;
+
+}
+
+.Copade62{
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color:rgba(224, 10, 7, 0.774);
+    border-radius: 20px;
+    color: rgb(0, 3, 164);
+    box-shadow: -1px 6px 6px;
+
+}
+
+.Copade70{
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgba(6, 148, 11, 0.774);
+    border-radius: 20px;
+    color: rgb(164, 22, 0);
+    box-shadow: -1px 6px 6px;
+
+}
+
+.Copade94{
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgba(237, 12, 12, 0.774);
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    box-shadow: -1px 6px 6px;
+
+}
+
+.Copade2002{
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgba(0, 89, 255, 0.774);
+    border-radius: 20px;
+    color: #ffffff;
+    box-shadow: -1px 6px 6px;
+
+}
+
+.fotodosjogadores58{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    height: 500px;
+    background-color: #dedede;
+
+}
+
+.fotodosjogadores62{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    height: 480px;
+    background-color: #dedede;
+
+
+}
+
+.fotodosjogadores70{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:450px;
+     }
+}
+
+.fotodosjogadores94{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:460px;
+     }
+
+}
+.fotodosjogadores2002{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:460px;
+     }
+
+}
+
+.escalações{
+    padding: 2%;
+    margin-top: 18px;
+    font-size: 18px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(243, 245, 134);
+    border-radius: 2px;
+    color: rgb(120, 213, 99);
+    font-family: "poppins";
+
+
+
+}
+
+.Escalação58{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:460px;
+     }
+
+}
+
+.Escalação62{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:450px;
+     }
+
+}
+
+.Escalação70{
+         display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:460px;
+     }
+
+}
+
+.Escalação94{   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:460px;
+     }
+
+}
+
+.Escalação2002{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:460px;
+     }
+
+}
+
+
+
+.Técnico58{
+    background-color: rgb(255, 255, 4);
+    border-radius: 20px;
+    color: rgb(0, 113, 34);
+    font-size: 20px;
+    font-weight: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    padding: 6px 6px 6px 16px;
+    margin: 20px;
+    width: 400px;
+    height: 80px;
+    font-family: "poppins";
+    border: 2px solid rgb(30, 133, 75);
+    box-shadow: -1px 6px 6px;
+
+}
+
+.Técnico62{
+    background-color: rgb(255, 255, 4);
+    border-radius: 20px;
+    color: rgb(0, 113, 34);
+    font-size: 18px;
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    padding: 6px 6px 6px 16px;
+    margin: 20px;
+    width: 400px;
+    height: 100px;
+    font-family: "poppins";
+     border: 2px solid rgb(30, 133, 75);
+    box-shadow: -1px 6px 6px;
+
+
+}
+
+.Técnico70{
+    background-color: rgb(255, 255, 4);
+    border-radius: 20px;
+    color: rgb(0, 113, 34);
+    font-size: 18px;
+    font-weight: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    padding: 6px 6px 6px 16px;
+    margin: 20px;
+    width: 400px;
+    height: 100px;
+    font-family: "poppins";
+    border: 2px solid rgb(30, 133, 75);
+    box-shadow: -1px 6px 6px;
+
+}
+
+.Técnico94{
+    background-color: rgb(255, 255, 4);
+    border-radius: 20px;
+    color: rgb(0, 113, 34);
+    font-size: 20px;
+    font-weight: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    padding: 6px 6px 6px 16px;
+    margin: 20px;
+    width: 400px;
+    height: 80px;
+    font-family: "poppins";
+    border: 2px solid rgb(30, 133, 75);
+    box-shadow: -1px 6px 6px;
+
+
+
+}
+.Técnico2002{
+    background-color: rgb(255, 255, 4);
+    border-radius: 20px;
+    color: rgb(0, 113, 34);
+    font-size: 20px;
+    font-weight: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    padding: 6px 6px 6px 16px;
+    margin: 20px;
+    width: 400px;
+    height: 80px;
+    font-family: "poppins";
+    border: 2px solid rgb(30, 133, 75);
+    box-shadow: -1px 6px 6px;
+
+}
+.Goleiros{
+    font-size: 18px;
+    font-family: "poppins";
+    justify-content: left;
+    padding: 3px;
+    margin: 2px;
+
+    h2{
+        font-size: 25px;
+    color: rgb(0, 113, 34);
+    }
+}
+
+.Zagueiros{
+    font-size: 18px;
+    font-family: "poppins";
+    justify-content: left;
+    padding: 3px;
+    margin: 2px;
+    h2{
+    font-size: 25px;
+    color: rgb(0, 113, 34);
+
+}
+
+}
+
+.Laterais{
+    font-size: 18px;
+    font-family: "poppins";
+    justify-content: left;
+    padding: 3px;
+    margin: 2px;
+        h2{
+        font-size: 25px;
+    color: rgb(0, 113, 34);
+
+}
+
+
+}
+.Meio-Campistas{
+    font-size: 18px;
+    font-family: "poppins";
+    justify-content: left;
+    padding: 3px;
+    margin: 2px;
+
+    h2{
+    font-size: 25px;
+    color: rgb(0, 113, 34);
+}
+}
+.Atacantes{
+    font-size: 18px;
+    font-family: "poppins";
+    justify-content: left;
+    padding: 3px;
+    margin: 2px;
+
+    h2{
+     font-size: 25px;
+    color: rgb(0, 113, 34);
+}
+}
+
+p{
+    margin: 2px;;
+    font-size: 15px;
+    padding: 10px;
+    font-family: "poppins";
+
+}
+
+.Copade2026{
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgba(255, 30, 0, 0.774);
+    border-radius: 20px;
+    color: #ffffff;
+    box-shadow: -1px 6px 6px;
+}
+
+.fotodacopa26{
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:400px;
+     }
+
+}
+
+.Grupos{
+            display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+   img{ 
+     height:300px;
+     }
+
+}
+
+.Convocaçãofinal{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #dedede;
+    img{ 
+     height:400px;
+     }
+}
+
+.Umaquestão{
+    padding: 2%;
+    margin-top: 20px;
+    font-size: 26px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(243, 245, 134);
+    border-radius: 2px;
+    color: rgb(120, 213, 99);
+    font-family: "poppins";
+
+}
+
+.Destaques{
+    padding: 2%;
+    margin: 2%;
+    font-size: 16px;
+    display: flex;
+    background-color: rgb(43, 73, 245);
+    border-radius: 20px;
+    color: rgb(247, 251, 117);
+    font-family: "poppins";
+    width: 400px;
+    justify-content: space-between;
+
+}
+
+.destaques{
+    display: flex;
+    gap:24px;
+    list-style: none;
+    padding: 16px 20px;
+    width: 100%;
+    margin: 1;
+    justify-content: space-between;
+    flex-direction: column;
+    border: 2px solid rgb(153, 253, 153);
+    box-shadow: -1px 6px 6px;
+    background-color: #ffffff;
+    color: rgb(2, 2, 72);
+
+}
+
+.jogadores{
+    padding: 15px;
+    margin: 0px;
+    border: 1px solid;
+    border-radius: 20px;
+    height: 100px;
+
+     align-items: center;
+    justify-content: center;
+
+}
+
+aside{
+    display: flex;
+    margin: 20px;
+    padding: 3rem;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-family: "poppins";
+    display: grid;
+    gap: 3px;
+}
+
+footer{
+    display: flex;
+    padding: 2px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 600;
+    background-color: #c9b50085;
+    border-radius: 20px;
+    color: rgb(8, 0, 255);
+
+    
+}
